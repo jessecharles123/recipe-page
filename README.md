@@ -1,5 +1,6 @@
 ﻿# Frontend Mentor - Recipe page solution
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/7da5ca42-9951-41be-b079-76309ccfdf00/deploy-status)](https://app.netlify.com/projects/recipe-landing-pag/deploys)
 This is my solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). The goal was to recreate the provided recipe page design using semantic HTML, responsive CSS, and local font files from the starter assets.
 
 ## Table of contents
@@ -34,14 +35,12 @@ This project uses the `/design` assets and local font files from the `/assets` f
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-_Replace this image with a screenshot of your finished page._
+![](./screenshot.JPG)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://www.your-live-site-url.com)
+- Solution URL: [Github Repository](https://github.com/jessecharles123/recipe-page)
+- Live Site URL: [Netlify](https://recipe-landing-pag.netlify.app/)
 
 ## My process
 
